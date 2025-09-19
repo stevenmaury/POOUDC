@@ -1,0 +1,24 @@
+@startuml ddc_diagram
+
+class Pasajero {
+    - tipoDocumento: String
+    - numeroDocumento: String
+    - nombresApellidos: String
+    - horaPartida: String
+    - horaLlegada: String
+    - duracionVuelo: String
+    - codigoVuelo: String
+    - aerolinea: String
+    - valorPasaje: double
+    - claseAvion: String
+
+    + Pasajero()
+    + Pasajero(tipoDoc, numDoc, nombres, ...)
+    + getTipoDocumento(): String
+    + setTipoDocumento(tipoDoc: String): void
+    + mostrarDatos(): void
+    + aplicarDescuento(esFrecuente: boolean): double
+    + cancelarVuelo(): void
+}
+
+@enduml
